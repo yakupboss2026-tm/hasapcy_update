@@ -1,6 +1,6 @@
 {
  "version": "1.6.152",
- "notes": "ANALİZ programmanyň içinde (diňe administrator, parol diňe ilkinji gezek). Programmanyň içinden täzelenme.",
+ "notes": "Administrator bölümi programmanyň içinde; programmanyň içinden täzelenme.",
  "exe": "TM_BUSINESS_UPDATE.exe",
  "sha256": "30e352b610a59cd27778d9d135d0ab9667a36a316292611a54c2275a3afd8150",
  "size": 20465152
