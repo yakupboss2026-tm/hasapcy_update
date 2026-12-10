@@ -1,7 +1,7 @@
 {
- "version": "1.6.152",
- "notes": "Administrator bölümi programmanyň içinde; programmanyň içinden täzelenme.",
+ "version": "1.6.153",
+ "notes": "Hasabat ýumuşlary yzygiderli: Vitamin → Kosmetica → Tibet.",
  "exe": "TM_BUSINESS_UPDATE.exe",
- "sha256": "30e352b610a59cd27778d9d135d0ab9667a36a316292611a54c2275a3afd8150",
- "size": 20465152
+ "sha256": "8212dbbf1d4dcc466a06751e93960af089a75907427732896061776954191a12",
+ "size": 20467712
 }
