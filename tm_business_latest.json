@@ -1,7 +1,7 @@
 {
- "version": "1.6.153",
- "notes": "Hasabat ýumuşlary yzygiderli: Vitamin → Kosmetica → Tibet.",
+ "version": "1.6.154",
+ "notes": "Düzediş: baş sahypa boş görünýärdi — düzedildi.",
  "exe": "TM_BUSINESS_UPDATE.exe",
- "sha256": "8212dbbf1d4dcc466a06751e93960af089a75907427732896061776954191a12",
+ "sha256": "17735748eafe40a02e78b7517646a91abcf2d011a0d8a34c038f6f165100624f",
  "size": 20467712
 }
