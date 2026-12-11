@@ -1,7 +1,7 @@
 {
- "version": "1.6.154",
- "notes": "Düzediş: baş sahypa boş görünýärdi — düzedildi.",
+ "version": "1.6.155",
+ "notes": "Içki düzedişler: administrator bölümleri programmanyň öz salgysynda; programma ýeňilleşdi.",
  "exe": "TM_BUSINESS_UPDATE.exe",
- "sha256": "17735748eafe40a02e78b7517646a91abcf2d011a0d8a34c038f6f165100624f",
- "size": 20467712
+ "sha256": "bb53910b41e359120a208b261f5381613bd08e9e81c25650ccf9b366a69161c7",
+ "size": 20472320
 }
